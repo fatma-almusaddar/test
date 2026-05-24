@@ -1,0 +1,326 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+}
+.navbar .navbar-brand{
+    font-size: 25px;
+    font-weight: bold;
+}
+.navbar .navbar-link{
+    margin-right: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.navbar .btn-primary{
+    font-size: 20px;
+   padding-left: 50px;
+   padding-right: 50px;
+}
+.hero h5{
+    color: blue;
+    margin-top: 140px;
+
+}
+.hero h1{
+    font-weight: bold;
+    font-size: 60px;
+    margin-top: 10px;
+}
+.hero p{
+    color: gray;
+    margin-top: 20px;
+}
+.hero .btn-primary{
+    margin-top: 20px;
+}
+.hero img{
+    margin-top: 130px;
+    margin-left: 60px;
+}
+.wew{
+    background-color:#f0f4f8;
+ margin-bottom: 30px;
+}
+.wew .h{
+    text-align: center;
+    font-weight: bold;
+    margin-top: 70px;
+}
+.wew .h span{
+    color: blue;
+}
+.wew .p2{
+    color: gray;
+    text-align: center;
+    margin-top: 30px;
+    
+}
+
+.wew .card{
+    border: none;
+    margin: 30px;
+}
+.wew .card-title{
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 25px;
+}
+.wew .card-subtitle{
+    color: gray;
+    margin-top: 20px;
+}
+.wew .card-text{
+    font-weight:bold ;
+    color: blue;
+    margin-top: 30px;
+}
+.fat .col1{
+    margin-left: 200px;
+    margin-top: 200px;
+}
+.fat  .col h1{ font-weight: bold;
+    font-size: 35px;
+    margin-top: 100px;
+}
+   
+.fat h1 span{
+    color: blue;
+    
+}
+.fat p{
+    color: gray;
+    margin-top: 30px;
+}
+.mal h1{
+    font-weight: bold;
+    font-size: 50px;
+   margin-left: 130px;
+   margin-top: 100px;
+
+}
+.mal  h1 span{
+    color: blue;
+    margin-top: 30px;
+}
+.mal p{
+    color: gray;
+    
+    margin-left: 130px;
+   
+}
+.mal h3{
+    font-weight:bold ;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-left: 130px;
+}
+.hos{
+    margin-top: 100px;
+}
+.hos h1{
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 150px;
+}
+.hos h1 span{
+    color: blue;
+}
+.hos p{
+    color: gray;
+    margin-top: 30px;
+}
+.hos .row-cols-2{
+    font-weight: bold;
+    margin-right: 30px;
+    margin-top: 30px;
+    padding-top: 30px;
+    
+}
+.yos{
+    margin-top: 200px;
+}
+.yos h1{
+    text-align: center;
+    font-weight: bold;
+    margin-top: 70px;
+    margin-top: 30px;
+}
+.yos p{
+    color: gray;
+    text-align: center;
+    margin-top: 30px;
+}
+.yos .card{
+    border: none;
+    margin-top: 30px;
+}
+.yos .card-text{
+    color: black;
+    font-weight: bold;
+    font-size: 21px;
+}
+.yos .text1{
+    font-size: 18px;
+    color: blue;
+   font-weight: lighter;
+   margin-top: 0;
+} 
+.arw{
+    background-color:#f0f4f8;
+    size: 1000px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+.arw h1{
+    font-weight: bold;
+    font-size: 29px;
+margin-top: 48px;
+text-align: center;
+}
+.arw h1 span{
+    color: blue;
+}
+.arw p{
+    color: gray;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 60px;
+
+}
+.arw .card-title{
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.arw .card{
+    border: none;
+    background-color: #c2f2fd;
+}
+.arw .card .list-group-item{
+ border: none;  
+ background-color: #c2f2fd;
+ text-align: left;
+ margin-left: 70px;
+ margin-bottom: 10px;
+}
+.arw .btn-light{
+    margin-top: 20px;
+}
+.ah{
+    padding-top: 20px;
+    margin-top: 100px;
+}
+.ah h1{
+    font-weight: bold;
+    font-size: 35px;
+margin-top: 48px;
+text-align: center;
+}
+.ah h1 span{
+    color: blue;
+}
+.ah p{
+    color: gray;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 60px;
+
+}
+.ah .card{
+    border: none;
+}
+.ah .card-title{
+    text-align: left;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.ah .card-subtitle{
+    text-align: left;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.abd{
+    padding-top: 20px;
+    margin-top: 100px;
+}
+.abd h1{
+    font-weight: bold;
+    font-size: 35px;
+margin-top: 48px;
+text-align: center;
+}
+.abd h1 span{
+    color: blue;
+}
+.abd p{
+    color: gray;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 60px;
+
+}
+.abd .card{
+    border: none;
+}
+.abd .card-subtitle{
+    color: blue;
+}
+.abd .card-title{
+    font-weight: bold;
+}
+.abd .card-text{
+    text-align: left;
+    
+}
+.last{
+    padding-top: 20px;
+    margin-top: 100px;
+    background-color:#f5f3f3;
+}
+.last h1{
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-right: 40px;
+}
+.last .d-flex{
+    margin-top:20px ;
+    margin-bottom: 50px;
+    margin-top: 30px;
+    
+}
+.last h2{
+    font-weight: bold;
+    font-size: 25px;
+    
+    
+}
+.last p{
+    color: gray;
+   
+}
+.last h3{
+margin-left: 40px;
+font-size: 20px;
+
+
+}
+footer{
+    background-color:#212121 ;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+
+}
+footer h5{
+    font-size: 20px;
+}
+
